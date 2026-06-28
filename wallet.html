@@ -1,0 +1,332 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Responsive Admin Dashboard</title>
+
+    <!-- MATERIAL ICONS SHARP -->
+    <link href="https://fonts.googleapis.com/icon?family=Material+Icons+Sharp" rel="stylesheet">
+
+    <!-- GOOGLE FONTS : POPPINS -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+
+    <!-- MAIN STYLESHEET -->
+    <link rel="stylesheet" href="/css/wallet.css">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+    <script src="/js/wallet.js"></script>
+</head>
+<body>
+    <nav>
+        <div class="container">
+            <a href="index.html"><img src="https://i.ibb.co/LhY9KjRv/MSB.png" class="logo"></a>
+            <div class="search-bar">
+                <span class="material-icons-sharp">search</span>
+                <input type="search" placeholder="Search">
+            </div>
+            <div class="profile-area">
+                <div class="theme-btn">
+                <span class="material-icons-sharp">hdr_auto</span>
+                <span class="material-icons-sharp">explicit</span>
+                </div>
+                <div class="profile">
+                    <div class="profile-photo">
+                        <img src="./images/monster.png">
+                    </div>
+                    <h5> User_123</h5>
+                    <span class="material-icons-sharp">expand_more</span>
+                </div>
+                <button id="menu-btn">
+                    <span class="material-icons-sharp">menu</span>
+                </button>
+            </div>
+            
+        </div>
+    </nav>
+<!------- نهايه الناف بار --------->
+
+    <main>
+        <aside id="sidebar">
+            <button id="close-btn">
+                <span class="material-icons-sharp">close</span>
+            </button>
+            <div class="sidebar">
+                <a  href="/index.html" >
+                    <span class="material-icons-sharp">dashboard</span>
+                    <h4>Dashboard</h4>
+                </a>
+                <a  href="curren.html">
+                    <span class="material-icons-sharp">currency_exchange</span>
+                    <h4>Exchange</h4>
+                </a>
+                <a  href="wallet.html" class="active">
+                    <span class="material-icons-sharp">account_balance_wallet</span>
+                    <h4>Wallet</h4>
+                </a>
+                <a  href="/transaction.html">
+                    <span class="material-icons-sharp">credit_card</span>
+                    <h4>Transaction</h4>
+                </a>
+                <a  href="/analytics.html">
+                    <span class="material-icons-sharp">analytics</span>
+                    <h4>Analytics</h4>
+                </a>
+                <a  href="message.html">
+                    <span class="material-icons-sharp">message</span>
+                    <h4>Messages</h4>
+                </a>
+                <a  href="/help.html">
+                    <span class="material-icons-sharp">help_center</span>
+                    <h4>Help center</h4>
+                </a>
+                <a  href="/setting.html">
+                    <span class="material-icons-sharp">settings</span>
+                    <h4>Settings</h4>
+                </a>
+            </div>
+            <!-- end of side bar -->
+
+            <div class="updates">
+                <span class="material-icons-sharp">update</span>
+                <h4>Updates Available</h4>
+                <p>Security Updates</p>
+                <p>General Updates</p>
+                <a href="#">Update Now</a>
+            </div>
+        </aside>
+        <!-- end of side  -->
+        <!-- WALLET CONTENT -->
+        <section class="wallet-content">
+            <!-- Wallet Header -->
+            <div class="wallet-header">
+                <h1>🏦 Your Digital Wallet</h1>
+                <p>Manage all your accounts and cards in one place</p>
+                <div class="wallet-stats">
+                    <div class="stat-item">
+                        <span class="material-icons-sharp">account_balance</span>
+                        <span>3 Accounts</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="material-icons-sharp">credit_card</span>
+                        <span>2 Cards</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="material-icons-sharp">attach_money</span>
+                        <span>Total: $12,847.19</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Main Cards -->
+            <div class="main-cards">
+                <!-- Primary Card -->
+                <div class="card primary-card">
+                    <div class="card-header">
+                        <div class="left">
+                            <img src="/images/e2efd281-a2a2-47dd-bd40-9c53889b9403-md.jpeg" alt="EWB Logo">
+                            <div>
+                                <h2>EWB Platinum</h2>
+                                <small>Primary Account</small>
+                            </div>
+                        </div>
+                        <span class="material-icons-sharp">more_vert</span>
+                    </div>
+                    
+                    <div class="balance">
+                        $8,271.99
+                        <small>USD</small>
+                    </div>
+                    
+                    <div class="card-details">
+                        <div class="detail-item">
+                            <small>Card Number</small>
+                            <h4>**** 4832</h4>
+                        </div>
+                        <div class="detail-item">
+                            <small>Expiry Date</small>
+                            <h4>08/26</h4>
+                        </div>
+                        <div class="detail-item">
+                            <small>CVV</small>
+                            <h4>***</h4>
+                        </div>
+                    </div>
+                    
+                    <div class="card-details">
+                        <div class="detail-item">
+                            <small>Card Holder</small>
+                            <h4>Zeyad Dewedar</h4>
+                        </div>
+                        <div class="detail-item">
+                            <small>Status</small>
+                            <h4 style="color: var(--color-success);">Active</h4>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Quick Actions -->
+                <div class="card">
+                    <h3 style="margin-bottom: 1.5rem;">Quick Actions</h3>
+                    <div class="wallet-actions">
+                        <a href="#" class="action-btn">
+                            <span class="material-icons-sharp">add</span>
+                            <h4>Add Money</h4>
+                        </a>
+                        <a href="#" class="action-btn">
+                            <span class="material-icons-sharp">send</span>
+                            <h4>Send Money</h4>
+                        </a>
+                        <a href="#" class="action-btn">
+                            <span class="material-icons-sharp">swap_horiz</span>
+                            <h4>Transfer</h4>
+                        </a>
+                        <a href="#" class="action-btn">
+                            <span class="material-icons-sharp">receipt</span>
+                            <h4>Pay Bills</h4>
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Recent Transactions -->
+            <div class="recent-transactions">
+                <h2>Recent Transactions</h2>
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Transaction</th>
+                            <th>Date</th>
+                            <th>Amount</th>
+                            <th>Status</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>
+                                <div class="transaction-type">
+                                    <span class="material-icons-sharp">shopping_bag</span>
+                                    <div>
+                                        <h4>Amazon Purchase</h4>
+                                        <small>Online Shopping</small>
+                                    </div>
+                                </div>
+                            </td>
+                            <td>Feb 15, 2024</td>
+                            <td style="color: var(--color-danger);">-$249.99</td>
+                            <td><span class="status completed">Completed</span></td>
+                        </tr>
+                        <tr>
+                            <td>
+                                <div class="transaction-type">
+                                    <span class="material-icons-sharp">account_balance</span>
+                                    <div>
+                                        <h4>Salary Deposit</h4>
+                                        <small>Monthly Salary</small>
+                                    </div>
+                                </div>
+                            </td>
+                            <td>Feb 14, 2024</td>
+                            <td style="color: var(--color-success);">+$3,500.00</td>
+                            <td><span class="status completed">Completed</span></td>
+                        </tr>
+                        <tr>
+                            <td>
+                                <div class="transaction-type">
+                                    <span class="material-icons-sharp">send</span>
+                                    <div>
+                                        <h4>Money Transfer</h4>
+                                        <small>To Ahmed Mohamed</small>
+                                    </div>
+                                </div>
+                            </td>
+                            <td>Feb 13, 2024</td>
+                            <td style="color: var(--color-danger);">-$1,200.00</td>
+                            <td><span class="status pending">Pending</span></td>
+                        </tr>
+                        <tr>
+                            <td>
+                                <div class="transaction-type">
+                                    <span class="material-icons-sharp">restaurant</span>
+                                    <div>
+                                        <h4>Restaurant Payment</h4>
+                                        <small>Fine Dining</small>
+                                    </div>
+                                </div>
+                            </td>
+                            <td>Feb 12, 2024</td>
+                            <td style="color: var(--color-danger);">-$89.50</td>
+                            <td><span class="status completed">Completed</span></td>
+                        </tr>
+                        <tr>
+                            <td>
+                                <div class="transaction-type">
+                                    <span class="material-icons-sharp">subscriptions</span>
+                                    <div>
+                                        <h4>Netflix Subscription</h4>
+                                        <small>Monthly Payment</small>
+                                    </div>
+                                </div>
+                            </td>
+                            <td>Feb 11, 2024</td>
+                            <td style="color: var(--color-danger);">-$15.99</td>
+                            <td><span class="status completed">Completed</span></td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <!-- All Accounts -->
+            <div class="recent-transactions">
+                <h2>All Accounts</h2>
+                <div class="accounts-list">
+                    <div class="account-card">
+                        <div class="account-icon">
+                            <span class="material-icons-sharp">account_balance</span>
+                        </div>
+                        <div class="account-info">
+                            <h4>Savings Account</h4>
+                            <small>***7281 | USD</small>
+                        </div>
+                        <div class="account-balance">
+                            <h4>$4,250.50</h4>
+                        </div>
+                    </div>
+                    
+                    <div class="account-card">
+                        <div class="account-icon">
+                            <span class="material-icons-sharp">credit_card</span>
+                        </div>
+                        <div class="account-info">
+                            <h4>Credit Card</h4>
+                            <small>***4832 | USD</small>
+                        </div>
+                        <div class="account-balance">
+                            <h4>$8,271.99</h4>
+                        </div>
+                    </div>
+                    
+                    <div class="account-card">
+                        <div class="account-icon">
+                            <span class="material-icons-sharp">account_balance_wallet</span>
+                        </div>
+                        <div class="account-info">
+                            <h4>Investment Account</h4>
+                            <small>***9154 | USD</small>
+                        </div>
+                        <div class="account-balance">
+                            <h4>$12,500.00</h4>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+</body>
+</html>

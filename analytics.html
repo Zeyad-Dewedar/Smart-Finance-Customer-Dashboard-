@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bank Analytics Dashboard</title>
+    <link href="https://fonts.googleapis.com/icon?family=Material+Icons+Sharp" rel="stylesheet">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <script src="/js/analytics.js"></script>
+    <link rel="stylesheet" href="/css/analytics.css">
+    <!-- <link rel="stylesheet" href="/style.css"> -->
+</head>
+<body>
+    <!-- NAVBAR -->
+    <nav>
+        <div class="container">
+            <a href="index.html"><img src="https://i.ibb.co/LhY9KjRv/MSB.png" class="logo"></a>
+            <div class="search-bar">
+                <span class="material-icons-sharp">search</span>
+                <input type="search" placeholder="Search">
+            </div>
+            <div class="profile-area">
+                <div class="theme-btn">
+                <span class="material-icons-sharp">hdr_auto</span>
+                <span class="material-icons-sharp">explicit</span>
+                </div>
+                <div class="profile">
+                    <div class="profile-photo">
+                        <img src="./images/monster.png">
+                    </div>
+                    <h5> User_123</h5>
+                    <span class="material-icons-sharp">expand_more</span>
+                </div>
+                    <button id="menu-btn">
+                    <span class="material-icons-sharp">menu</span>
+                </button>
+            </div>
+            
+        </div>
+    </nav>
+
+    <!-- MAIN CONTENT -->
+    <main>
+        <!-- SIDEBAR -->
+        <aside id="sidebar">
+            <button id="close-btn">
+                <span class="material-icons-sharp">close</span>
+            </button>
+
+            <div class="sidebar">
+                <a  href="/index.html">
+                    <span class="material-icons-sharp">dashboard</span>
+                    <h4>Dashboard</h4>
+                </a>
+                <a  href="/curren.html">
+                    <span class="material-icons-sharp">currency_exchange</span>
+                    <h4>Exchange</h4>
+                </a>
+                <a  href="/wallet.html">
+                    <span class="material-icons-sharp">account_balance_wallet</span>
+                    <h4>Wallet</h4>
+                </a>
+                <a  href="/transaction.html">
+                    <span class="material-icons-sharp">credit_card</span>
+                    <h4>Transaction</h4>
+                </a>
+                <a  href="/analytics.html" class="active">
+                    <span class="material-icons-sharp">analytics</span>
+                    <h4>Analytics</h4>
+                </a>
+                <a  href="message.html">
+                    <span class="material-icons-sharp">message</span>
+                    <h4>Messages</h4>
+                </a>
+                <a  href="/help.html">
+                    <span class="material-icons-sharp">help_center</span>
+                    <h4>Help center</h4>
+                </a>
+                <a  href="/setting.html">
+                    <span class="material-icons-sharp">settings</span>
+                    <h4>Settings</h4>
+                </a>
+            </div>
+
+            <div class="updates">
+                <span class="material-icons-sharp">update</span>
+                <h4>Updates Available</h4>
+                <p>Security Updates</p>
+                <p>General Updates</p>
+                <a href="#">Update Now</a>
+            </div>
+        </aside>
+        
+        <!-- DASHBOARD CONTENT -->
+        <section class="dashboard-content">
+            <!-- Dashboard Header -->
+            <div class="dashboard-header">
+                <h1>🏦 Bank Analytics </h1>
+                <div class="header-info">
+                    <div>
+                        <span class="security-badge">🔐 Secure & Compliant System</span>
+                        <span class="time-display" id="update-time">Updating...</span>
+                    </div>
+                    <div class="filter-bar">
+                        <button class="filter-btn active" onclick="changePeriod('Today')">Today</button>
+                        <button class="filter-btn" onclick="changePeriod('Week')">Week</button>
+                        <button class="filter-btn" onclick="changePeriod('Month')">Month</button>
+                        <button class="filter-btn" onclick="changePeriod('Quarter')">Quarter</button>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Dashboard Grid -->
+            <div class="dashboard-grid">
+                <!-- Transaction Trends Card -->
+                <div class="card full-width">
+                    <div class="card-title">
+                        <h3>📈 Financial Transaction Trends</h3>
+                        <span>Last 30 Days</span>
+                    </div>
+                    <div class="chart-container">
+                        <canvas id="transactionsChart"></canvas>
+                    </div>
+                    <div class="chart-legend" id="transactionsLegend"></div>
+                </div>
+                
+                <!-- Transfers Distribution Card -->
+                <div class="card">
+                    <div class="card-title">
+                        <h3>💰 Transfers Distribution</h3>
+                        <span>This Month</span>
+                    </div>
+                    <div class="chart-container">
+                        <canvas id="transfersChart"></canvas>
+                    </div>
+                    <div class="metrics-grid">
+                        <div class="metric-box">
+                            <div class="metric-label">Domestic Transfers</div>
+                            <div class="metric-value">78%</div>
+                        </div>
+                        <div class="metric-box">
+                            <div class="metric-label">International Transfers</div>
+                            <div class="metric-value">22%</div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Branches Performance Card -->
+                <div class="card">
+                    <div class="card-title">
+                        <h3>🏢 Main Branches Performance</h3>
+                        <span>TOP 5</span>
+                    </div>
+                    <div class="chart-container">
+                        <canvas id="branchesChart"></canvas>
+                    </div>
+                </div>
+                
+                <!-- Channels Distribution Card -->
+                <div class="card">
+                    <div class="card-title">
+                        <h3>📱 Channels Distribution</h3>
+                        <span>Usage Percentage</span>
+                    </div>
+                    <div class="chart-container">
+                        <canvas id="channelsChart"></canvas>
+                    </div>
+                    <div class="chart-legend" id="channelsLegend"></div>
+                </div>
+                
+                <!-- Security Indicators Card -->
+                <div class="card full-width">
+                    <div class="card-title">
+                        <h3>🛡️ Security & Monitoring Indicators</h3>
+                        <span>Last 7 Days</span>
+                    </div>
+                    <div class="chart-container">
+                        <canvas id="securityChart"></canvas>
+                    </div>
+                    <div class="metrics-grid">
+                        <div class="metric-box">
+                            <div class="metric-label">Suspicious Attempts</div>
+                            <div class="metric-value negative">24</div>
+                        </div>
+                        <div class="metric-box">
+                            <div class="metric-label">Security Alerts</div>
+                            <div class="metric-value negative">3</div>
+                        </div>
+                        <div class="metric-box">
+                            <div class="metric-label">Success Rate</div>
+                            <div class="metric-value positive">99.2%</div>
+                        </div>
+                        <div class="metric-box">
+                            <div class="metric-label">Risk Level</div>
+                            <div class="metric-value positive">Low</div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Services Performance Card -->
+                <div class="card">
+                    <div class="card-title">
+                        <h3>⚡ Services Performance</h3>
+                        <span>Response Time</span>
+                    </div>
+                    <div class="chart-container">
+                        <canvas id="performanceChart"></canvas>
+                    </div>
+                </div>
+                
+                <!-- Age Demographics Card -->
+                <div class="card">
+                    <div class="card-title">
+                        <h3>👥 Age Demographics</h3>
+                        <span>Active Customers</span>
+                    </div>
+                    <div class="chart-container">
+                        <canvas id="ageChart"></canvas>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+</body>
+</html>

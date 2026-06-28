@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+        <html lang="en">
+        <head>
+            <meta charset="UTF-8">
+            <meta name="viewport" content="width=device-width, initial-scale=1.0">
+            <title>Bank Analytics Dashboard</title>
+            <link href="https://fonts.googleapis.com/icon?family=Material+Icons+Sharp" rel="stylesheet">
+            <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+            <script src="/js/secure.js" defer></script>
+            <link rel="stylesheet" href="/css/secure.css">
+        </head>
+        <body>
+            <!-- NAVBAR -->
+            <nav>
+                <div class="container">
+                    <a href="index.html"><img src="https://i.ibb.co/LhY9KjRv/MSB.png" class="logo"></a>
+                    <div class="search-bar">
+                        <span class="material-icons-sharp">search</span>
+                        <input type="search" placeholder="Search">
+                    </div>
+                    <div class="profile-area">
+                        <div class="theme-btn">
+                        <span class="material-icons-sharp">hdr_auto</span>
+                        <span class="material-icons-sharp">explicit</span>
+                        </div>
+                        <div class="profile">
+                            <div class="profile-photo">
+                                <img src="./images/monster.png">
+                            </div>
+                            <h5> User_123</h5>
+                            <span class="material-icons-sharp">expand_more</span>
+                        </div>
+                        <button id="menu-btn">
+                    <span class="material-icons-sharp">menu</span>
+                </button>
+                    </div>
+                    
+                </div>
+            </nav>
+
+            <!-- MAIN CONTENT -->
+            <main>
+                <!-- SIDEBAR -->
+                <aside id="sidebar">
+                    <button id="close-btn">
+                <span class="material-icons-sharp">close</span>
+            </button>
+                    <div class="sidebar">
+                        <a  href="/index.html">
+                            <span class="material-icons-sharp">dashboard</span>
+                            <h4>Dashboard</h4>
+                        </a>
+                        <a  href="curren.html">
+                            <span class="material-icons-sharp">currency_exchange</span>
+                            <h4>Exchange</h4>
+                        </a>
+                        <a  href="/wallet.html">
+                            <span class="material-icons-sharp">account_balance_wallet</span>
+                            <h4>Wallet</h4>
+                        </a>
+                        <a  href="/transaction.html">
+                            <span class="material-icons-sharp">credit_card</span>
+                            <h4>Transaction</h4>
+                        </a>
+                        <a  href="/analytics.html" >
+                            <span class="material-icons-sharp">analytics</span>
+                            <h4>Analytics</h4>
+                        </a>
+                        <a  href="message.html">
+                            <span class="material-icons-sharp">message</span>
+                            <h4>Messages</h4>
+                        </a>
+                        <a  href="/help.html">
+                            <span class="material-icons-sharp">help_center</span>
+                            <h4>Help center</h4>
+                        </a>
+                        <a  href="/setting.html" class="active">
+                            <span class="material-icons-sharp">settings</span>
+                            <h4>Settings</h4>
+                        </a>
+                    </div>
+
+                    <div class="updates">
+                        <span class="material-icons-sharp">update</span>
+                        <h4>Updates Available</h4>
+                        <p>Security Updates</p>
+                        <p>General Updates</p>
+                        <a href="#">Update Now</a>
+                    </div>
+                </aside>
+
+                <section class="security-page">
+
+    <h2>Security Settings</h2>
+    <!-- Tabs -->
+            <div class="settings-tabs">
+                <button class="tab" data-tab="profile" onclick="window.location.href='setting.html'">Profile</button>
+                <button class="tab active" data-tab="security" >Security</button>
+                <button class="tab" data-tab="preferences" onclick="window.location.href='peref.html'">Preferences</button>
+                <button class="tab" data-tab="privacy" onclick="window.location.href='priv.html'">Privacy & Sessions</button>
+            </div>
+
+    <!-- CHANGE PASSWORD -->
+    <div class="security-card">
+        <h3>Change Password</h3>
+        <form class="security-form">
+
+    <div class="password-field">
+        <input type="password" placeholder="Current Password" id="currentPassword">
+        <span class="material-icons-sharp toggle-password" data-target="currentPassword">
+            visibility
+        </span>
+    </div>
+
+    <div class="password-field">
+        <input type="password" placeholder="New Password" id="newPassword">
+        <span class="material-icons-sharp toggle-password" data-target="newPassword">
+            visibility
+        </span>
+    </div>
+
+    <h4 id="strengthText" class="password-strength-text" aria-live="polite"></h4>
+
+    <div class="password-field">
+        <input type="password" placeholder="Confirm New Password" id="confirmPassword">
+        <span class="material-icons-sharp toggle-password" data-target="confirmPassword">
+            visibility
+        </span>
+    </div>
+
+    <button type="submit" id="changePasswordBtn" disabled>
+        Update Password
+    </button>
+
+</form>
+
+    </div>
+
+    <!-- TWO FACTOR AUTH -->
+    <div class="security-card">
+        <h3>Two-Factor Authentication (2FA)</h3>
+        <div class="toggle-row">
+            <p>Enable 2FA using SMS / Authenticator App</p>
+            <label class="switch">
+                <input type="checkbox" id="2faToggle">
+                <span class="slider"></span>
+            </label>
+        </div>
+    </div>
+
+    <!-- ACTIVE SESSIONS -->
+    <div class="security-card">
+        <h3>Active Sessions</h3>
+        <ul class="sessions">
+            <li>
+                <span>Chrome • Windows • Cairo</span>
+                <button class="danger-btn">Logout</button>
+            </li>
+            <li>
+                <span>Mobile App • Android</span>
+                <button class="danger-btn">Logout</button>
+            </li>
+        </ul>
+    </div>
+
+    <!-- LOGIN ALERTS -->
+    <div class="security-card">
+        <h3>Login Alerts</h3>
+        <div class="toggle-row">
+            <p>Email me when a new login is detected</p>
+            <label class="switch">
+                <input type="checkbox" checked>
+                <span class="slider"></span>
+            </label>
+        </div>
+    </div>
+
+    <!-- ROLE INFO -->
+    <div class="security-card">
+        <h3>Account Role</h3>
+        <p class="role">Role: <strong>Bank Analyst (Read Only)</strong></p>
+    </div>
+
+</section>
+
+            </main>
+
+
+            <!-- OTP MODAL -->
+<div class="otp-modal" id="otpModal">
+    <div class="otp-box">
+    <h3>Verify OTP</h3>
+    <p>Enter the 6-digit code sent to your phone</p>
+
+    <div class="otp-inputs">
+        <input maxlength="1">
+        <input maxlength="1">
+        <input maxlength="1">
+        <input maxlength="1">
+        <input maxlength="1">
+        <input maxlength="1">
+    </div>
+
+    <p class="otp-timer">
+        Resend code in <span id="timer">60</span>s
+    </p>
+
+    <button class="verify-btn">Verify</button>
+    <button class="resend-btn" disabled>Resend OTP</button>
+    <button class="cancel-btn" onclick="closeOTP()">Cancel</button>
+</div>
+
+</div>
+
+        </body>
+        </html>

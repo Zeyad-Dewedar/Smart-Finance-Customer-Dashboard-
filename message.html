@@ -1,0 +1,459 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Responsive Admin Dashboard</title>
+    <script src="https://kit.fontawesome.com/91081d7dd9.js" crossorigin="anonymous"></script>
+    <link rel="stylesheet" href="style.css">
+
+    <!-- MATERIAL ICONS SHARP -->
+    <link href="https://fonts.googleapis.com/icon?family=Material+Icons+Sharp" rel="stylesheet">
+
+    <!-- GOOGLE FONTS : POPPINS -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+
+    <!-- MAIN STYLESHEET -->
+    <link rel="stylesheet" href="/css/message.css">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+    <script src="/js/message.js" defer></script>
+</head>
+<body>
+    <nav>
+        <div class="container">
+            <a href="index.html"><img src="https://i.ibb.co/LhY9KjRv/MSB.png" class="logo"></a>
+            <div class="search-bar">
+                <span class="material-icons-sharp">search</span>
+                <input type="search" placeholder="Search">
+            </div>
+            <div class="profile-area">
+                <div class="theme-btn">
+                <span class="material-icons-sharp">hdr_auto</span>
+                <span class="material-icons-sharp">explicit</span>
+                </div>
+                <div class="profile">
+                    <div class="profile-photo">
+                        <img src="./images/monster.png">
+                    </div>
+                    <h5> User_123</h5>
+                    <span class="material-icons-sharp">expand_more</span>
+                </div>
+                <button id="menu-btn" class="side">
+                    <span class="material-icons-sharp">menu</span>
+                </button>
+            </div>
+            
+        </div>
+    </nav>
+<!------- نهايه الناف بار --------->
+
+    <main>
+        <aside id="sidebar">
+            <button id="close-btn" class="side">
+                <span class="material-icons-sharp">close</span>
+            </button>
+
+            <div class="sidebar">
+                <a  href="index.html" >
+                    <span class="material-icons-sharp">dashboard</span>
+                    <h4>Dashboard</h4>
+                </a>
+                <a  href="curren.html">
+                    <span class="material-icons-sharp">currency_exchange</span>
+                    <h4>Exchange</h4>
+                </a>
+                <a  href="/wallet.html">
+                    <span class="material-icons-sharp">account_balance_wallet</span>
+                    <h4>Wallet</h4>
+                </a>
+                <a  href="/transaction.html">
+                    <span class="material-icons-sharp">credit_card</span>
+                    <h4>Transaction</h4>
+                </a>
+                <a  href="/analytics.html">
+                    <span class="material-icons-sharp">analytics</span>
+                    <h4>Analytics</h4>
+                </a>
+                <a  href="message.html" class="active">
+                    <span class="material-icons-sharp">message</span>
+                    <h4>Messages</h4>
+                </a>
+                <a  href="/help.html">
+                    <span class="material-icons-sharp">help_center</span>
+                    <h4>Help center</h4>
+                </a>
+                <a  href="/setting.html">
+                    <span class="material-icons-sharp">settings</span>
+                    <h4>Settings</h4>
+                </a>
+            </div>
+            <!-- end of side bar -->
+
+            <div class="updates">
+                <span class="material-icons-sharp">update</span>
+                <h4>Updates Available</h4>
+                <p>Security Updates</p>
+                <p>General Updates</p>
+                <a href="#">Update Now</a>
+            </div>
+        </aside>
+
+        <!-- Messages Page Content -->
+            <div class="messages-container">
+                <!-- Page Header -->
+                <div class="page-header">
+                    <h1><i class="fas fa-comments"></i> Customer Messages</h1>
+                    <div class="header-actions">
+                        <button type="button" class="btn btn-primary" id="newConversationBtn">
+                            <i class="fas fa-plus"></i> New Conversation
+                        </button>
+                        <button class="btn btn-secondary">
+                            <i class="fas fa-download"></i> Export
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Stats Cards -->
+                <div class="stats-grid">
+                    <div class="stat-card">
+                        <div class="stat-icon unread">
+                            <i class="fas fa-envelope"></i>
+                        </div>
+                        <div class="stat-info">
+                            <h3>12</h3>
+                            <p>Unread Messages</p>
+                        </div>
+                    </div>
+                    
+                    <div class="stat-card">
+                        <div class="stat-icon pending">
+                            <i class="fas fa-clock"></i>
+                        </div>
+                        <div class="stat-info">
+                            <h3>8</h3>
+                            <p>Waiting Reply</p>
+                        </div>
+                    </div>
+                    
+                    <div class="stat-card">
+                        <div class="stat-icon resolved">
+                            <i class="fas fa-check-circle"></i>
+                        </div>
+                        <div class="stat-info">
+                            <h3>34</h3>
+                            <p>Resolved Today</p>
+                        </div>
+                    </div>
+                    
+                    <div class="stat-card">
+                        <div class="stat-icon time">
+                            <i class="fas fa-stopwatch"></i>
+                        </div>
+                        <div class="stat-info">
+                            <h3>2.4 min</h3>
+                            <p>Avg. Response Time</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Main Content Grid -->
+                <div class="content-grid">
+                    <!-- Conversations List -->
+                    <div class="conversations-section">
+                        <div class="section-header">
+                            <h2>Recent Conversations</h2>
+                            <div class="filter-tabs">
+                                <button class="filter-btn active">All</button>
+                                <button class="filter-btn">Unread</button>
+                                <button class="filter-btn">Urgent</button>
+                            </div>
+                        </div>
+
+                        <div class="search-box">
+                            <i class="fas fa-search"></i>
+                            <input type="text" placeholder="Search customers or account number...">
+                        </div>
+
+                        <div class="conversations-list">
+                            <!-- Conversation Item 1 -->
+                            <div class="conversation-item active urgent">
+                                <div class="customer-avatar">
+                                    AM
+                                </div>
+                                <div class="conversation-details">
+                                    <div class="customer-header">
+                                        <h4>Ahmed Mohamed</h4>
+                                        <span class="badge urgent-badge">URGENT</span>
+                                        <span class="time">10:30 AM</span>
+                                    </div>
+                                    <p class="message-preview">My transfer is still pending since yesterday...</p>
+                                    <div class="conversation-footer">
+                                        <span class="account">Account: SA9345XX</span>
+                                        <span class="unread-count">2</span>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Conversation Item 2 -->
+                            <div class="conversation-item">
+                                <div class="customer-avatar">
+                                    SK
+                                </div>
+                                <div class="conversation-details">
+                                    <div class="customer-header">
+                                        <h4>Sarah Khalid</h4>
+                                        <span class="badge resolved-badge">Resolved</span>
+                                        <span class="time">Yesterday</span>
+                                    </div>
+                                    <p class="message-preview">Thank you for the quick help with my card issue!</p>
+                                    <div class="conversation-footer">
+                                        <span class="account">Account: SA7821YY</span>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Conversation Item 3 -->
+                            <div class="conversation-item pending">
+                                <div class="customer-avatar">
+                                    OH
+                                </div>
+                                <div class="conversation-details">
+                                    <div class="customer-header">
+                                        <h4>Omar Hassan</h4>
+                                        <span class="badge pending-badge">Pending</span>
+                                        <span class="time">2 hours ago</span>
+                                    </div>
+                                    <p class="message-preview">Can you check my card delivery status?</p>
+                                    <div class="conversation-footer">
+                                        <span class="account">Account: SA5567ZZ</span>
+                                        <span class="unread-count">1</span>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Conversation Item 4 -->
+                            <div class="conversation-item">
+                                <div class="customer-avatar">
+                                    LA
+                                </div>
+                                <div class="conversation-details">
+                                    <div class="customer-header">
+                                        <h4>Layla Ahmed</h4>
+                                        <span class="badge resolved-badge">Resolved</span>
+                                        <span class="time">Yesterday</span>
+                                    </div>
+                                    <p class="message-preview">Need bank statement for March 2024</p>
+                                    <div class="conversation-footer">
+                                        <span class="account">Account: SA3345AA</span>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Conversation Item 5 -->
+                            <div class="conversation-item pending">
+                                <div class="customer-avatar">
+                                    KA
+                                </div>
+                                <div class="conversation-details">
+                                    <div class="customer-header">
+                                        <h4>Khaled Ali</h4>
+                                        <span class="badge pending-badge">Pending</span>
+                                        <span class="time">1 hour ago</span>
+                                    </div>
+                                    <p class="message-preview">What are the international transfer fees?</p>
+                                    <div class="conversation-footer">
+                                        <span class="account">Account: SA1122BB</span>
+                                        <span class="unread-count">1</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Chat Area -->
+                    <div class="chat-section">
+                        <div class="chat-header">
+                            <div class="current-customer">
+                                <div class="customer-avatar large">
+                                    AM
+                                </div>
+                                <div class="customer-info">
+                                    <h3>Ahmed Mohamed</h3>
+                                    <p class="p1">Account: SA9345XX • Customer Since: 2022</p>
+                                </div>
+                            </div>
+                            <div class="chat-actions">
+                                <button class="action-btn">
+                                    <i class="fas fa-phone"></i> Call
+                                </button>
+                                <button class="action-btn">
+                                    <i class="fas fa-user-check"></i> Mark Resolved
+                                </button>
+                                <button class="action-btn">
+                                    <i class="fas fa-share"></i> Transfer
+                                </button>
+                            </div>
+                        </div>
+
+                        <div class="chat-messages">
+                            <!-- Message from Customer -->
+                            <div class="message received">
+                                <div class="message-content">
+                                    <p>Hello, my international transfer is still pending since yesterday. I need it urgently.</p>
+                                    <span class="message-time">Yesterday, 2:45 PM</span>
+                                </div>
+                            </div>
+
+                            <!-- Message from Agent -->
+                            <div class="message sent">
+                                <div class="message-content">
+                                    <p>Hello Ahmed, I've checked your transfer. International transfers take 24-48 hours to process. I've escalated it for priority handling.</p>
+                                    <span class="message-time">Yesterday, 3:00 PM</span>
+                                </div>
+                            </div>
+
+                            <!-- Message from Customer -->
+                            <div class="message received">
+                                <div class="message-content">
+                                    <p>It's been more than 24 hours already. Can you provide an exact time?</p>
+                                    <span class="message-time">Today, 10:30 AM</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Message Input -->
+                        <div class="message-input">
+                            <textarea placeholder="Type your reply here..."></textarea>
+                            <button class="send-btn">
+                                <i class="fas fa-paper-plane"></i> Send
+                            </button>
+                        </div>
+
+                        <!-- Quick Replies -->
+                        <div class="quick-replies">
+                            <h4>Quick Replies:</h4>
+                            <div class="reply-buttons">
+                                <button class="reply-btn">Transfer will complete in 24 hours</button>
+                                <button class="reply-btn">Please check your email for confirmation</button>
+                                <button class="reply-btn">Your request is being processed</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Customer Info & Templates -->
+                    <div class="info-section">
+                        <!-- Customer Details -->
+                        <div class="info-card-2">
+                            <h3><i class="fas fa-user-circle"></i> Customer Details</h3>
+                            <div class="details-list">
+                                <div class="detail-item">
+                                    <span class="label">Membership No:</span>
+                                    <span class="value">789456</span>
+                                </div>
+                                <div class="detail-item">
+                                    <span class="label">Last Transaction:</span>
+                                    <span class="value">Transfer $1,200 (2024-03-15)</span>
+                                </div>
+                                <div class="detail-item">
+                                    <span class="label">Service Level:</span>
+                                    <span class="value premium">Premium</span>
+                                </div>
+                                <div class="detail-item">
+                                    <span class="label">Contact:</span>
+                                    <span class="value">+966 50 123 4567</span>
+                                </div>
+                            </div>
+                            <div class="action-buttons">
+                                <button class="info-action-btn">
+                                    <i class="fas fa-eye"></i> View Account
+                                </button>
+                                <button class="info-action-btn">
+                                    <i class="fas fa-history"></i> Transaction History
+                                </button>
+                            </div>
+                        </div>
+
+                        <!-- Response Templates -->
+                        <div class="info-card-1">
+                            <h3><i class="fas fa-sticky-note"></i> Response Templates</h3>
+                            <div class="templates-list">
+                                <div class="template-item">
+                                    <h4>Greeting</h4>
+                                    <p>"Hello! How can I assist you today?"</p>
+                                    <button class="use-template-btn">Use</button>
+                                </div>
+                                <div class="template-item">
+                                    <h4>Transfer Issue</h4>
+                                    <p>"International transfers take 24-48 hours..."</p>
+                                    <button class="use-template-btn">Use</button>
+                                </div>
+                                <div class="template-item">
+                                    <h4>Card Block</h4>
+                                    <p>"Your card has been temporarily blocked..."</p>
+                                    <button class="use-template-btn">Use</button>
+                                </div>
+                                <div class="template-item">
+                                    <h4>Statement Request</h4>
+                                    <p>"Statement has been sent to your email..."</p>
+                                    <button class="use-template-btn">Use</button>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Team Status -->
+                        <div class="info-card">
+                            <h3><i class="fas fa-users"></i> Team Status</h3>
+                            <div class="team-status">
+                                <div class="team-member">
+                                    <div class="member-info">
+                                        <!-- <div class="member-avatar">A</div> -->
+                                        <span>Ali</span>
+                                    </div>
+                                    <span class="member-status active">Online</span>
+                                </div>
+                                <div class="team-member">
+                                    <div class="member-info">
+                                        <!-- <div class="member-avatar">M</div> -->
+                                        <span>Mona</span>
+                                    </div>
+                                    <span class="member-status busy">Busy</span>
+                                </div>
+                                <div class="team-member">
+                                    <div class="member-info">
+                                        <!-- <div class="member-avatar">Y</div> -->
+                                        <span>Youssef</span>
+                                    </div>
+                                    <span class="member-status active">Online</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+    </main>
+
+            <div class="modal-overlay" id="newConversationModal">
+    <div class="modal">
+        <h3>New Conversation</h3>
+
+        <input type="text" id="customerName" placeholder="Customer Name">
+        <input type="text" id="accountNumber" placeholder="Account Number">
+        <textarea id="firstMessage" placeholder="First message..."></textarea>
+
+        <div class="modal-actions">
+        <button type="button" id="cancelChat" class="btn1 secondary">Cancel</button>
+        <button type="button" id="createChat" class="btn2 primary">Create</button>
+        </div>
+    </div>
+    </div>
+
+
+</body>
+</html>

@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bank Analytics Dashboard</title>
+    <link href="https://fonts.googleapis.com/icon?family=Material+Icons+Sharp" rel="stylesheet">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <script src="/js/help.js"></script>
+    <link rel="stylesheet" href="/css/help.css">
+</head>
+<body>
+    <!-- NAVBAR -->
+    <nav>
+        <div class="container">
+            <a href="index.html"><img src="https://i.ibb.co/LhY9KjRv/MSB.png" class="logo"></a>
+            <div class="search-bar">
+                <span class="material-icons-sharp">search</span>
+                <input type="search" placeholder="Search">
+            </div>
+            <div class="profile-area">
+                <div class="theme-btn">
+                <span class="material-icons-sharp">hdr_auto</span>
+                <span class="material-icons-sharp">explicit</span>
+                </div>
+                <div class="profile">
+                    <div class="profile-photo">
+                        <img src="./images/monster.png">
+                    </div>
+                    <h5> User_123</h5>
+                    <span class="material-icons-sharp">expand_more</span>
+                </div>
+                <button id="menu-btn">
+                    <span class="material-icons-sharp">menu</span>
+                </button>
+            </div>
+            
+        </div>
+    </nav>
+
+    <!-- MAIN CONTENT -->
+    <main>
+        <!-- SIDEBAR -->
+        <aside id="sidebar">
+            <button id="close-btn">
+                <span class="material-icons-sharp">close</span>
+            </button>
+
+            <div class="sidebar">
+                <a  href="/index.html">
+                    <span class="material-icons-sharp">dashboard</span>
+                    <h4>Dashboard</h4>
+                </a>
+                <a  href="curren.html">
+                    <span class="material-icons-sharp">currency_exchange</span>
+                    <h4>Exchange</h4>
+                </a>
+                <a  href="/wallet.html">
+                    <span class="material-icons-sharp">account_balance_wallet</span>
+                    <h4>Wallet</h4>
+                </a>
+                <a  href="/transaction.html">
+                    <span class="material-icons-sharp">credit_card</span>
+                    <h4>Transaction</h4>
+                </a>
+                <a  href="/analytics.html" >
+                    <span class="material-icons-sharp">analytics</span>
+                    <h4>Analytics</h4>
+                </a>
+                <a  href="message.html">
+                    <span class="material-icons-sharp">message</span>
+                    <h4>Messages</h4>
+                </a>
+                <a  href="/help.html" class="active">
+                    <span class="material-icons-sharp">help_center</span>
+                    <h4>Help center</h4>
+                </a>
+                <a  href="/setting.html">
+                    <span class="material-icons-sharp">settings</span>
+                    <h4>Settings</h4>
+                </a>
+            </div>
+
+            <div class="updates">
+                <span class="material-icons-sharp">update</span>
+                <h4>Updates Available</h4>
+                <p>Security Updates</p>
+                <p>General Updates</p>
+                <a href="#">Update Now</a>
+            </div>
+        </aside>
+
+        <!-- CONTENT -->
+<section class="help-content">
+
+    <div class="h-1">
+        <h2>Help Center</h2>
+    <p class="subtitle">How can we help you today?</p>
+    </div>
+
+    <!-- SEARCH -->
+    <div class="help-search">
+        <span class="material-icons-sharp">search</span>
+        <input type="text" id="helpSearch" placeholder="Search for help...">
+    </div>
+
+    <!-- CATEGORIES -->
+    <div class="help-categories">
+        <div class="category-card">
+            <span class="material-icons-sharp">account_balance_wallet</span>
+            <h4>Wallet</h4>
+            <p>Manage wallets and transactions</p>
+        </div>
+        <div class="category-card">
+            <span class="material-icons-sharp">security</span>
+            <h4>Security</h4>
+            <p>Password & account protection</p>
+        </div>
+        <div class="category-card">
+            <span class="material-icons-sharp">currency_exchange</span>
+            <h4>Exchange</h4>
+            <p>Trading & conversions</p>
+        </div>
+        <div class="category-card">
+            <span class="material-icons-sharp">support_agent</span>
+            <h4>Support</h4>
+            <p>Tickets & live chat</p>
+        </div>
+    </div>
+
+    <!-- FAQ -->
+    <h3 class="section-title">Top Questions</h3>
+
+    <div class="faq-container">
+        <div class="faq-item">
+            <div class="faq-question">
+                <h4>How can I create a new wallet?</h4>
+                <span class="material-icons-sharp">expand_more</span>
+            </div>
+            <div class="faq-answer">
+                Go to Wallet section and click on "Add Wallet".
+            </div>
+        </div>
+
+        <div class="faq-item">
+            <div class="faq-question">
+                <h4>I forgot my password, what should I do?</h4>
+                <span class="material-icons-sharp">expand_more</span>
+            </div>
+            <div class="faq-answer">
+                Use the "Forgot Password" option on login page.
+            </div>
+        </div>
+
+        <div class="faq-item">
+            <div class="faq-question">
+                <h4>How can I contact support?</h4>
+                <span class="material-icons-sharp">expand_more</span>
+            </div>
+            <div class="faq-answer">
+                You can contact support via tickets or live chat.
+            </div>
+        </div>
+    </div>
+
+    <!-- TICKET SYSTEM -->
+    <h3 class="section-title">Submit a Support Ticket</h3>
+
+    <div class="ticket-box">
+        <form class="ticket-form">
+            <div class="form-group">
+                <label>Subject</label>
+                <input type="text" placeholder="Ticket subject">
+            </div>
+
+            <div class="form-group">
+                <label>Category</label>
+                <select>
+                    <option>Wallet</option>
+                    <option>Security</option>
+                    <option>Exchange</option>
+                    <option>Other</option>
+                </select>
+            </div>
+
+            <div class="form-group">
+                <label>Message</label>
+                <textarea placeholder="Describe your issue"></textarea>
+            </div>
+
+            <button type="submit">Submit Ticket</button>
+        </form>
+    </div>
+
+    <h3 class="section-title">My Tickets</h3>
+
+    <div class="ticket-list">
+    <div class="ticket-item">
+    <div class="ticket-header">
+        <div>
+            <h4>Password Reset Issue</h4>
+            <p>Status: <span class="open">Open</span></p>
+        </div>
+        <span class="material-icons-sharp arrow">expand_more</span>
+    </div>
+
+    <div class="ticket-details">
+        <p><strong>Category:</strong> Security</p>
+        <p><strong>Description:</strong> I cannot reset my password.</p>
+        <p><strong>Last Update:</strong> 2 hours ago</p>
+    </div>
+</div>
+
+
+    <div class="ticket-item">
+    <div class="ticket-header">
+        <div>
+            <h4>Wallet Deposit Delay</h4>
+            <p>Status: <span class="closed">Closed</span></p>
+        </div>
+        <span class="material-icons-sharp arrow">expand_more</span>
+    </div>
+
+    <div class="ticket-details">
+        <p><strong>Category:</strong> Wallet</p>
+        <p><strong>Description:</strong> My deposit is delayed more than 24 hours.</p>
+        <p><strong>Last Update:</strong> Yesterday</p>
+    </div>
+</div>
+
+
+    <!-- SUPPORT -->
+    <div class="support-box">
+        <h3>Need more help?</h3>
+        <p>Our support team is available 24/7</p>
+        <div class="support-actions">
+            <button id="openChat">Live Chat</button>
+            <button class="outline">Submit Ticket</button>
+        </div>
+    </div>
+
+    <!-- SYSTEM STATUS -->
+    <div class="system-status">
+        <h4>System Status</h4>
+        <p>🟢 All systems operational</p>
+    </div>
+
+</section>
+
+<!-- LIVE CHAT -->
+<div class="chat-btn" id="chatBtn">💬</div>
+
+<div class="chat-window" id="chatWindow">
+    <div class="chat-header">
+        <h4>Live Support</h4>
+        <span id="closeChat">✖</span>
+    </div>
+
+    <div class="chat-body">
+        <div class="message support">Hello 👋 How can we help you?</div>
+        <div class="message user">I need help with my wallet</div>
+    </div>
+
+    <div class="chat-input">
+        <input type="text" placeholder="Type your message...">
+        <button>Send</button>
+    </div>
+</div>
+
+
+
+    </main>
+</body>
+</html>

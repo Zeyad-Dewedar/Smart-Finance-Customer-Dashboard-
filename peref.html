@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+        <html lang="en">
+        <head>
+            <meta charset="UTF-8">
+            <meta name="viewport" content="width=device-width, initial-scale=1.0">
+            <title>Bank Analytics Dashboard</title>
+            <link href="https://fonts.googleapis.com/icon?family=Material+Icons+Sharp" rel="stylesheet">
+            <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+            <script src="/js/peref.js" defer></script>
+            <link rel="stylesheet" href="/css/peref.css">
+        </head>
+        <body>
+            <!-- NAVBAR -->
+            <nav>
+                <div class="container">
+                    <a href="index.html"><img src="https://i.ibb.co/LhY9KjRv/MSB.png" class="logo"></a>
+                    <div class="search-bar">
+                        <span class="material-icons-sharp">search</span>
+                        <input type="search" placeholder="Search">
+                    </div>
+                    <div class="profile-area">
+                        <div class="theme-btn">
+                        <span class="material-icons-sharp">hdr_auto</span>
+                        <span class="material-icons-sharp">explicit</span>
+                        </div>
+                        <div class="profile">
+                            <div class="profile-photo">
+                                <img src="./images/monster.png">
+                            </div>
+                            <h5> User_123</h5>
+                            <span class="material-icons-sharp">expand_more</span>
+                        </div>
+                        <button id="menu-btn">
+                    <span class="material-icons-sharp">menu</span>
+                </button>
+                    </div>
+                    
+                </div>
+            </nav>
+
+            <!-- MAIN CONTENT -->
+            <main>
+                <!-- SIDEBAR -->
+                <aside id="sidebar">
+                    <button id="close-btn">
+                <span class="material-icons-sharp">close</span>
+            </button>
+                    <div class="sidebar">
+                        <a  href="/index.html">
+                            <span class="material-icons-sharp">dashboard</span>
+                            <h4>Dashboard</h4>
+                        </a>
+                        <a  href="curren.html">
+                            <span class="material-icons-sharp">currency_exchange</span>
+                            <h4>Exchange</h4>
+                        </a>
+                        <a  href="/wallet.html">
+                            <span class="material-icons-sharp">account_balance_wallet</span>
+                            <h4>Wallet</h4>
+                        </a>
+                        <a  href="/transaction.html">
+                            <span class="material-icons-sharp">credit_card</span>
+                            <h4>Transaction</h4>
+                        </a>
+                        <a  href="/analytics.html" >
+                            <span class="material-icons-sharp">analytics</span>
+                            <h4>Analytics</h4>
+                        </a>
+                        <a  href="message.html">
+                            <span class="material-icons-sharp">message</span>
+                            <h4>Messages</h4>
+                        </a>
+                        <a  href="/help.html">
+                            <span class="material-icons-sharp">help_center</span>
+                            <h4>Help center</h4>
+                        </a>
+                        <a  href="/setting.html" class="active">
+                            <span class="material-icons-sharp">settings</span>
+                            <h4>Settings</h4>
+                        </a>
+                    </div>
+
+                    <div class="updates">
+                        <span class="material-icons-sharp">update</span>
+                        <h4>Updates Available</h4>
+                        <p>Security Updates</p>
+                        <p>General Updates</p>
+                        <a href="#">Update Now</a>
+                    </div>
+                </aside>
+
+                <section class="settings-content">
+                <h2>Preferences Settings</h2>
+            <!-- Tabs -->
+            <div class="settings-tabs">
+                <button class="tab" data-tab="profile" onclick="window.location.href='setting.html'">Profile</button>
+                <button class="tab " data-tab="security" onclick="window.location.href='secure.html'">Security</button>
+                <button class="tab active" data-tab="preferences">Preferences</button>
+                <button class="tab" data-tab="privacy" onclick="window.location.href='priv.html'">Privacy & Sessions</button>
+            </div>
+
+            
+                <div class="tab-panel" id="preferences">
+        <div class="preferences-container">
+    <!-- APPEARANCE -->
+    <div class="preferences-card">
+        <h3>Appearance</h3>
+        <div class="pref-row">
+            <span>Theme</span>
+            <select id="themeSelect">
+                <option value="dark">Dark</option>
+                <option value="light">Light</option>
+                <option>System</option>
+            </select>
+        </div>
+        <div class="pref-row">
+            <span>Font Size</span>
+            <select  id="fontSizeSelect">
+                <option value="normal">Normal</option>
+                <option value="large">Large</option>
+            </select>
+        </div>
+    </div>
+    <!-- LANGUAGE -->
+    <div class="preferences-card">
+        <h3>Language & Region</h3>
+        <div class="pref-row">
+            <span>Language</span>
+            <select id="languageSelect">
+                <option value="en">English</option>
+                <option value="ar">Arabic</option>
+            </select>
+        </div>
+        <div class="pref-row">
+            <span>Timezone</span>
+            <select>
+                <option>GMT +2 (Cairo)</option>
+                <option>GMT +1</option>
+                <option>GMT</option>
+            </select>
+        </div>
+        <div class="pref-row">
+            <span>Date Format</span>
+            <select>
+                <option>DD/MM/YYYY</option>
+                <option>MM/DD/YYYY</option>
+            </select>
+        </div>
+    </div>
+    <!-- NOTIFICATIONS -->
+    <div class="preferences-card">
+    <h3>Notifications</h3>
+
+    <div class="pref-row">
+        <span>Email Notifications</span>
+        <label class="switch">
+            <input type="checkbox" id="emailNotifications">
+            <span class="slider"></span>
+        </label>
+    </div>
+
+    <div class="pref-row">
+        <span>Login Alerts</span>
+        <label class="switch">
+            <input type="checkbox" id="loginAlerts">
+            <span class="slider"></span>
+        </label>
+    </div>
+
+    <div class="pref-row">
+        <span>Marketing Messages</span>
+        <label class="switch">
+            <input type="checkbox" id="marketingMessages">
+            <span class="slider"></span>
+        </label>
+    </div>
+</div>
+
+    <!-- DASHBOARD -->
+    <div class="preferences-card">
+        <h3>Dashboard Behavior</h3>
+        <div class="pref-row">
+    <span>Default Page</span>
+    <select id="defaultPage">
+        <option value="dashboard">Dashboard</option>
+        <option value="analytics">Analytics</option>
+        <option value="wallet">Wallet</option>
+    </select>
+</div>
+
+    <div class="pref-row">
+    <span>Auto Refresh Data</span>
+    <label class="switch">
+        <input type="checkbox" id="autoRefresh">
+        <span class="slider"></span>
+    </label>
+    </div>
+
+    </div>
+</div>
+        </div>
+                </section>
+            </main>
+        </body>
+        </html>

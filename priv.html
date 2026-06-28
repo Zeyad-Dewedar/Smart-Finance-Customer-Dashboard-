@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+        <html lang="en">
+        <head>
+            <meta charset="UTF-8">
+            <meta name="viewport" content="width=device-width, initial-scale=1.0">
+            <title>Bank Analytics Dashboard</title>
+            <link href="https://fonts.googleapis.com/icon?family=Material+Icons+Sharp" rel="stylesheet">
+            <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+            <script src="/js/priv.js" defer></script>
+            <link rel="stylesheet" href="/css/priv.css">
+        </head>
+        <body>
+            <!-- NAVBAR -->
+            <nav>
+                <div class="container">
+                    <a href="index.html"><img src="https://i.ibb.co/LhY9KjRv/MSB.png" class="logo"></a>
+                    <div class="search-bar">
+                        <span class="material-icons-sharp">search</span>
+                        <input type="search" placeholder="Search">
+                    </div>
+                    <div class="profile-area">
+                        <div class="theme-btn">
+                        <span class="material-icons-sharp">hdr_auto</span>
+                        <span class="material-icons-sharp">explicit</span>
+                        </div>
+                        <div class="profile">
+                            <div class="profile-photo">
+                                <img src="./images/monster.png">
+                            </div>
+                            <h5> User_123</h5>
+                            <span class="material-icons-sharp">expand_more</span>
+                        </div>
+                        <button id="menu-btn" class="bt2">
+                    <span class="material-icons-sharp">menu</span>
+                </button>
+                    </div>
+                    
+                </div>
+            </nav>
+
+            <!-- MAIN CONTENT -->
+            <main>
+                <!-- SIDEBAR -->
+                <aside id="sidebar">
+                    <button id="close-btn" class="bt1">
+                <span class="material-icons-sharp">close</span>
+            </button>
+                    <div class="sidebar">
+                        <a  href="/index.html">
+                            <span class="material-icons-sharp">dashboard</span>
+                            <h4>Dashboard</h4>
+                        </a>
+                        <a  href="curren.html">
+                            <span class="material-icons-sharp">currency_exchange</span>
+                            <h4>Exchange</h4>
+                        </a>
+                        <a  href="/wallet.html">
+                            <span class="material-icons-sharp">account_balance_wallet</span>
+                            <h4>Wallet</h4>
+                        </a>
+                        <a  href="/transaction.html">
+                            <span class="material-icons-sharp">credit_card</span>
+                            <h4>Transaction</h4>
+                        </a>
+                        <a  href="/analytics.html" >
+                            <span class="material-icons-sharp">analytics</span>
+                            <h4>Analytics</h4>
+                        </a>
+                        <a  href="message.html">
+                            <span class="material-icons-sharp">message</span>
+                            <h4>Messages</h4>
+                        </a>
+                        <a  href="/help.html">
+                            <span class="material-icons-sharp">help_center</span>
+                            <h4>Help center</h4>
+                        </a>
+                        <a  href="/setting.html" class="active">
+                            <span class="material-icons-sharp">settings</span>
+                            <h4>Settings</h4>
+                        </a>
+                    </div>
+
+                    <div class="updates">
+                        <span class="material-icons-sharp">update</span>
+                        <h4>Updates Available</h4>
+                        <p>Security Updates</p>
+                        <p>General Updates</p>
+                        <a href="#">Update Now</a>
+                    </div>
+                </aside>
+
+                <section class="settings-content">
+                <h2>Privacy & Sessions Settings</h2>
+            <!-- Tabs -->
+            <div class="settings-tabs">
+                <button class="tab" data-tab="profile" onclick="window.location.href='setting.html'">Profile</button>
+                <button class="tab " data-tab="security" onclick="window.location.href='secure.html'">Security</button>
+                <button class="tab " data-tab="preferences" onclick="window.location.href='peref.html'">Preferences</button>
+                <button class="tab active" data-tab="privacy">Privacy & Sessions</button>
+            </div>
+
+            <div class="tab-panel" id="privacy">
+                <div class="privacy-container">
+
+    <!-- ACTIVE SESSIONS -->
+    <div class="privacy-card">
+        <h3>Active Sessions</h3>
+
+        <div class="session-row">
+            <div>
+                <strong>This Device</strong>
+                <p>Chrome • Windows • Cairo</p>
+                <small>Last active: Now</small>
+            </div>
+            <button class="danger-btn">Logout</button>
+            <span class="current-session">Current</span>
+        </div>
+        
+
+        <div class="session-row">
+            <div>
+                <strong>Mobile Device</strong>
+                <p>Android • Egypt</p>
+                <small>Last active: 10 minutes ago</small>
+            </div>
+            <button class="danger-btn">Logout</button>
+        </div>
+    </div>
+
+    <!-- LOGOUT ALL -->
+    <div class="privacy-card danger-zone">
+
+    <h3>Logout from all devices</h3>
+    <p class="danger-desc">
+        This will log you out from all active sessions on all devices.
+    </p>
+
+    <!-- DEVICES LIST -->
+    <ul class="devices-list">
+
+    <li class="device-item current">
+        <div class="device-info">
+            <strong>Chrome on Windows</strong>
+            <span class="device-meta">
+                Web Session • IP: 192.168.1.24 • Cairo, Egypt
+            </span>
+        </div>
+        <div class="device-status">
+            <span class="badge current">Current</span>
+            <small>Now</small>
+        </div>
+    </li>
+
+    <li class="device-item">
+        <div class="device-info">
+            <strong>Android App</strong>
+            <span class="device-meta">
+                Mobile Session • IP: 102.44.18.9 • Egypt
+            </span>
+        </div>
+        <div class="device-status">
+            <span class="badge trusted">Trusted</span>
+            <small>10 minutes ago</small>
+        </div>
+    </li>
+
+    <li class="device-item">
+        <div class="device-info">
+            <strong>Safari on iPhone</strong>
+            <span class="device-meta">
+                Web Session • IP: 85.214.92.1 • Unknown
+            </span>
+        </div>
+        <div class="device-status">
+            <span class="badge warning">New</span>
+            <small>Yesterday</small>
+        </div>
+    </li>
+
+</ul>
+
+
+    <button class="logout-all-btn" id="logoutAllBtn">
+        Logout All Devices
+    </button>
+
+</div>
+
+
+    <!-- PRIVACY CONTROLS -->
+    <div class="privacy-card">
+        <h3>Privacy Controls</h3>
+
+        <div class="pref-row">
+            <span>Usage Analytics</span>
+            <label class="switch">
+                <input type="checkbox" id="usageAnalytics" checked>
+                <span class="slider"></span>
+            </label>
+        </div>
+
+        <div class="pref-row">
+            <span>Personalized Experience</span>
+            <label class="switch">
+                <input type="checkbox" id="personalizedContent">
+                <span class="slider"></span>
+            </label>
+        </div>
+    </div>
+
+    <!-- LOGIN HISTORY -->
+    <div class="privacy-card">
+        <h3>Login History</h3>
+
+        <ul class="login-history">
+            <li class="success">
+                ✔ Successful login — Cairo — 10:42 AM
+            </li>
+            <li class="danger">
+                ✖ Failed login — Unknown location — 02:13 AM
+            </li>
+            <li class="success">
+                ✔ Successful login — Mobile — Yesterday
+            </li>
+        </ul>
+    </div>
+</div>
+            </div>
+                </section>
+            </main>
+            <!-- LOGOUT ALL MODAL -->
+<div class="modal-overlay" id="logoutModal">
+    <div class="modal-box">
+        <h3>Logout from all devices</h3>
+        <p>
+            You will be logged out from all active sessions on all devices.
+            This action cannot be undone.
+        </p>
+
+        <div class="modal-actions">
+            <button class="modal-cancel" id="cancelLogout">
+                Cancel
+            </button>
+            <button class="modal-danger" id="confirmLogout">
+                Logout All Devices
+            </button>
+        </div>
+    </div>
+</div>
+
+        </body>
+        </html>

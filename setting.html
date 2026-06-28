@@ -1,0 +1,282 @@
+        <!DOCTYPE html>
+        <html lang="en">
+        <head>
+            <meta charset="UTF-8">
+            <meta name="viewport" content="width=device-width, initial-scale=1.0">
+            <title>Bank Analytics Dashboard</title>
+            <link href="https://fonts.googleapis.com/icon?family=Material+Icons+Sharp" rel="stylesheet">
+            <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+            <script src="/js/setting.js" defer></script>
+            <link rel="stylesheet" href="/css/setting.css">
+        </head>
+        <body>
+            <!-- NAVBAR -->
+            <nav>
+                <div class="container">
+                    <a href="index.html"><img src="https://i.ibb.co/LhY9KjRv/MSB.png" class="logo"></a>
+                    <div class="search-bar">
+                        <span class="material-icons-sharp">search</span>
+                        <input type="search" placeholder="Search">
+                    </div>
+                    <div class="profile-area">
+                        <div class="theme-btn">
+                        <span class="material-icons-sharp">hdr_auto</span>
+                        <span class="material-icons-sharp">explicit</span>
+                        </div>
+                        <div class="profile">
+                            <div class="profile-photo">
+                                <img src="./images/monster.png">
+                            </div>
+                            <h5> User_123</h5>
+                            <span class="material-icons-sharp">expand_more</span>
+                        </div>
+                        <button id="menu-btn">
+                    <span class="material-icons-sharp">menu</span>
+                </button>
+                    </div>
+                    
+                </div>
+            </nav>
+
+            <!-- MAIN CONTENT -->
+            <main>
+                <!-- SIDEBAR -->
+                <aside id="sidebar">
+                    <button id="close-btn">
+                <span class="material-icons-sharp">close</span>
+            </button>
+
+                    <div class="sidebar">
+                        <a  href="/index.html">
+                            <span class="material-icons-sharp">dashboard</span>
+                            <h4>Dashboard</h4>
+                        </a>
+                        <a  href="curren.html">
+                            <span class="material-icons-sharp">currency_exchange</span>
+                            <h4>Exchange</h4>
+                        </a>
+                        <a  href="/wallet.html">
+                            <span class="material-icons-sharp">account_balance_wallet</span>
+                            <h4>Wallet</h4>
+                        </a>
+                        <a  href="/transaction.html">
+                            <span class="material-icons-sharp">credit_card</span>
+                            <h4>Transaction</h4>
+                        </a>
+                        <a  href="/analytics.html" >
+                            <span class="material-icons-sharp">analytics</span>
+                            <h4>Analytics</h4>
+                        </a>
+                        <a  href="message.html">
+                            <span class="material-icons-sharp">message</span>
+                            <h4>Messages</h4>
+                        </a>
+                        <a  href="/help.html">
+                            <span class="material-icons-sharp">help_center</span>
+                            <h4>Help center</h4>
+                        </a>
+                        <a  href="/setting.html" class="active">
+                            <span class="material-icons-sharp">settings</span>
+                            <h4>Settings</h4>
+                        </a>
+                    </div>
+
+                    <div class="updates">
+                        <span class="material-icons-sharp">update</span>
+                        <h4>Updates Available</h4>
+                        <p>Security Updates</p>
+                        <p>General Updates</p>
+                        <a href="#">Update Now</a>
+                    </div>
+                </aside>
+
+                <!-- SETTINGS CONTENT -->
+        <section class="settings">
+
+            <h1>Settings</h1>
+
+            <!-- Tabs -->
+            <div class="settings-tabs">
+                <button class="tab active" data-tab="profile">Profile</button>
+                <button class="tab" data-tab="security" onclick="window.location.href='secure.html'">Security</button>
+                <button class="tab" data-tab="preferences" onclick="window.location.href='peref.html'">Preferences</button>
+                <button class="tab" data-tab="privacy" onclick="window.location.href='priv.html'">Privacy & Sessions</button>
+            </div>
+
+            <!-- Profile -->
+        <div class="tab-content active" id="profile">
+            <h2>Profile Settings</h2>
+
+    <!-- PROFILE IMAGE -->
+    <div class="profile-picture">
+    <img id="profileImg" src="./images/2.png">
+    <button class="btn secondary edit-only hidden" id="changePicBtn">Change Picture</button>
+    <input type="file" id="imgInput" hidden>
+    </div>
+
+    <!-- ========== PERSONAL INFO ========== -->
+    <h3>Personal Information</h3>
+
+    <div class="info-grid">
+
+    <div class="info-row">
+        <label>First Name</label>
+        <span class="view-only" id="firstNameText">User</span>
+        <input class="edit-only hidden" id="firstNameInput" value="Zeyad">
+    </div>
+
+    <div class="info-row">
+        <label>Last Name</label>
+        <span class="view-only" id="lastNameText">Ahmed</span>
+        <input class="edit-only hidden" id="lastNameInput" value="Ahmed">
+    </div>
+
+    <div class="info-row locked-field">
+    <label>National ID <span class="lock-icon" title="Cannot be changed">🔒</span></label>
+    <span class="view-only">29801011234567</span>
+    <input class="edit-only hidden" value="29801011234567" data-locked="true" readonly>
+    </div>
+
+
+    <div class="info-row">
+        <label>Age</label>
+        <span class="view-only" id="ageText">26</span>
+        <input class="edit-only hidden" id="ageInput" value="26">
+    </div>
+
+    </div>
+
+    <!-- ========== CONTACT INFO ========== -->
+    <h3>Contact Information</h3>
+
+    <div class="info-grid">
+
+    <div class="info-row">
+        <label>Mobile Number</label>
+        <span class="view-only" id="mobileText">01297653245</span>
+        <input class="edit-only hidden" id="mobileInput" value="01281725523">
+    </div>
+
+    <div class="info-row">
+        <label>Alternative Phone</label>
+        <span class="view-only" id="altPhoneText">01000000000</span>
+        <input class="edit-only hidden" id="altPhoneInput" value="01000000000">
+    </div>
+
+    <div class="info-row">
+        <label>Landline</label>
+        <span class="view-only" id="landlineText">022345678</span>
+        <input class="edit-only hidden" id="landlineInput" value="022345678">
+    </div>
+
+        <div class="info-row locked-field">
+    <label>Email <span class="lock-icon" title="Change requires approval">🔒</span></label>
+    <span class="view-only">user@email.com</span>
+    <input class="edit-only hidden" value="zeyad@email.com" data-locked="true" readonly>
+    <button class="request-btn edit-only hidden">Request Change</button>
+    </div>
+
+
+
+    <div class="info-row">
+        <label>Address</label>
+        <span class="view-only" id="addressText">Nasr City</span>
+        <input class="edit-only hidden" id="addressInput" value="Nasr City">
+    </div>
+
+    <div class="info-row">
+        <label>City</label>
+        <span class="view-only" id="cityText">Cairo</span>
+        <input class="edit-only hidden" id="cityInput" value="Cairo">
+    </div>
+
+    <div class="info-row locked-field">
+    <label>Country <span class="lock-icon">🔒</span></label>
+    <span class="view-only">Egypt</span>
+    <input class="edit-only hidden" value="Egypt" data-locked="true" readonly>
+    </div>
+
+
+    </div>
+
+    <!-- ========== ACCOUNT INFO ========== -->
+    <h3>Account Information</h3>
+
+    <div class="info-grid">
+
+    <div class="info-row locked-field">
+    <label>Account Type <span class="lock-icon">🔒</span></label>
+    <span class="view-only">Savings Account</span>
+    <input class="edit-only hidden" value="Savings Account" data-locked="true" readonly>
+    <button class="request-btn edit-only hidden">Request Change</button>
+    </div>
+
+
+    <div class="info-row locked-field">
+    <label>Account Number <span class="lock-icon">🔒</span></label>
+    <span class="view-only">**** **** **** 5523</span>
+    <input class="edit-only hidden" value="**** **** **** 5523" data-locked="true" readonly>
+    </div>
+
+    </div>
+    <!-- ACTIONS -->
+    <div class="actions">
+    <button class="btn primary" id="editBtn">Edit Profile</button>
+    <button class="btn primary hidden" id="saveBtn">Save Changes</button>
+    <button class="btn secondary hidden" id="cancelBtn">Cancel</button>
+    </div>
+        </div>
+        </section>
+            </main>
+
+
+    <!--  CHANGE MODAL -->
+    <div class="modal-overlay hidden" id="requestModal">
+
+    <div class="modal">
+
+        <div class="modal-header">
+        <h3>Request Data Change</h3>
+        <span class="close-modal" id="closeModal">&times;</span>
+        </div>
+
+        <p class="modal-desc">
+        This information is protected.  
+        Submit a request explaining why you need to update it.
+        </p>
+
+        <!-- INFO PREVIEW -->
+        <div class="modal-preview">
+        <div class="preview-item">
+            <span class="label">Field</span>
+            <span class="value" id="modalFieldName"></span>
+        </div>
+
+        <div class="preview-item">
+            <span class="label">Current Value</span>
+            <span class="value" id="modalCurrentValue"></span>
+        </div>
+        </div>
+
+        <!-- REASON -->
+        <div class="modal-input">
+        <label>Reason for change</label>
+        <textarea
+            id="modalReason"
+            placeholder="Explain why this information should be updated..."
+        ></textarea>
+        </div>
+
+        <!-- ACTIONS -->
+        <div class="modal-actions">
+        <button class="btn ghost" id="cancelRequest">Cancel</button>
+        <button class="btn primary" id="submitRequest">Submit Request</button>
+        </div>
+
+    </div>
+    </div>
+
+
+
+        </body>
+        </html>

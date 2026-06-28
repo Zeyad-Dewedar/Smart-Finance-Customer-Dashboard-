@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Responsive Admin Dashboard</title>
+
+    <!-- MATERIAL ICONS SHARP -->
+    <link href="https://fonts.googleapis.com/icon?family=Material+Icons+Sharp" rel="stylesheet">
+
+    <!-- GOOGLE FONTS : POPPINS -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+
+    <!-- MAIN STYLESHEET -->
+    <link rel="stylesheet" href="/css/transaction.css">
+    <!-- <link rel="stylesheet" href="style.css"> -->
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+    <script src="/js/transaction.js"></script>
+</head>
+<body>
+
+    <nav>
+        <div class="container">
+            <a href="index.html"><img src="https://i.ibb.co/LhY9KjRv/MSB.png" class="logo"></a>
+            <div class="search-bar">
+                <span class="material-icons-sharp">search</span>
+                <input type="search" placeholder="Search">
+            </div>
+            <div class="profile-area">
+                <div class="theme-btn">
+                <span class="material-icons-sharp">hdr_auto</span>
+                <span class="material-icons-sharp">explicit</span>
+                </div>
+                <div class="profile">
+                    <div class="profile-photo">
+                        <img src="./images/monster.png">
+                    </div>
+                    <h5> User_123</h5>
+                    <span class="material-icons-sharp">expand_more</span>
+                </div>
+                <button id="menu-btn">
+                    <span class="material-icons-sharp">menu</span>
+                </button>
+            </div>
+            
+        </div>
+    </nav>
+
+    <main>
+        <main>
+        <aside id="sidebar">
+            <button id="close-btn">
+                <span class="material-icons-sharp">close</span>
+            </button>
+
+            <div class="sidebar">
+                <a  href="/index.html">
+                    <span class="material-icons-sharp">dashboard</span>
+                    <h4>Dashboard</h4>
+                </a>
+                <a  href="curren.html">
+                    <span class="material-icons-sharp">currency_exchange</span>
+                    <h4>Exchange</h4>
+                </a>
+                <a  href="/wallet.html">
+                    <span class="material-icons-sharp">account_balance_wallet</span>
+                    <h4>Wallet</h4>
+                </a>
+                <a  href="transaction.html" class="active">
+                    <span class="material-icons-sharp">credit_card</span>
+                    <h4>Transaction</h4>
+                </a>
+                <a  href="/analytics.html">
+                    <span class="material-icons-sharp">analytics</span>
+                    <h4>Analytics</h4>
+                </a>
+                <a  href="message.html">
+                    <span class="material-icons-sharp">message</span>
+                    <h4>Messages</h4>
+                </a>
+                <a  href="/help.html">
+                    <span class="material-icons-sharp">help_center</span>
+                    <h4>Help center</h4>
+                </a>
+                <a  href="/setting.html">
+                    <span class="material-icons-sharp">settings</span>
+                    <h4>Settings</h4>
+                </a>
+            </div>
+            <!-- end of side bar -->
+
+            <div class="updates">
+                <span class="material-icons-sharp">update</span>
+                <h4>Updates Available</h4>
+                <p>Security Updates</p>
+                <p>General Updates</p>
+                <a href="#">Update Now</a>
+            </div>
+        </aside>
+    </main>
+
+    <table class="transactionsTable">
+    <thead>
+        <tr>
+            <th>Transaction ID</th>
+            <th>Date</th>
+            <th>From</th>
+            <th>To</th>
+            <th>Coin</th>
+            <th>Amount</th>
+            <th>Note</th>
+            <th class="success">Status</th>
+        </tr>
+    </thead>
+    <tbody>
+    <tr>
+    <td>#23524827484</td>
+    <td>23/09,2024</td>
+    <td>Benjamin</td>
+    <td>Asare</td>
+    <td>Bitcoin</td>
+    <td>0.24828</td>
+    <td>Part payment for a car</td>
+    <td class="success">Completed</td>
+    </tr>
+    <tr>
+    <td>#23524827484</td>
+    <td>23/09,2024</td>
+    <td>Benjamin</td>
+    <td>Asare</td>
+    <td>Bitcoin</td>
+    <td>0.24828</td>
+    <td>Part payment for a car</td>
+    <td class="success">Completed</td>
+    </tr>
+    <tr>
+    <td>#23524827484</td>
+    <td>23/09,2024</td>
+    <td>Benjamin</td>
+    <td>Asare</td>
+    <td>Bitcoin</td>
+    <td>0.24828</td>
+    <td>Part payment for a car</td>
+    <td class="danger">Completed</td>
+    </tr>
+    <tr>
+    <td>#23524827484</td>
+    <td>23/09,2024</td>
+    <td>Benjamin</td>
+    <td>Asare</td>
+    <td>Bitcoin</td>
+    <td>0.24828</td>
+    <td>Part payment for a car</td>
+    <td class="success">Completed</td>
+    </tr>
+    <tr>
+    <td>#23524827484</td>
+    <td>23/09,2024</td>
+    <td>Benjamin</td>
+    <td>Asare</td>
+    <td>Bitcoin</td>
+    <td>0.24828</td>
+    <td>Part payment for a car</td>
+    <td class="danger">Completed</td>
+    </tr>
+    <tr>
+    <td>#23524827484</td>
+    <td>23/09,2024</td>
+    <td>Benjamin</td>
+    <td>Asare</td>
+    <td>Bitcoin</td>
+    <td>0.24828</td>
+    <td>Part payment for a car</td>
+    <td class="success">Completed</td>
+    </tr>
+    <tr>
+    <td>#23524827484</td>
+    <td>23/09,2024</td>
+    <td>Benjamin</td>
+    <td>Asare</td>
+    <td>Bitcoin</td>
+    <td>0.24828</td>
+    <td>Part payment for a car</td>
+    <td class="success">Completed</td>
+    </tr>
+    <tr>
+    <td>#23524827484</td>
+    <td>23/09,2024</td>
+    <td>Benjamin</td>
+    <td>Asare</td>
+    <td>Bitcoin</td>
+    <td>0.24828</td>
+    <td>Part payment for a car</td>
+    <td class="success">Completed</td>
+    </tr>
+    <tr>
+    <td>#23524827484</td>
+    <td>23/09,2024</td>
+    <td>Benjamin</td>
+    <td>Asare</td>
+    <td>Bitcoin</td>
+    <td>0.24828</td>
+    <td>Part payment for a car</td>
+    <td class="success">Completed</td>
+    </tr>
+    <tr>
+    <td>#23524827484</td>
+    <td>23/09,2024</td>
+    <td>Benjamin</td>
+    <td>Asare</td>
+    <td>Bitcoin</td>
+    <td>0.24828</td>
+    <td>Part payment for a car</td>
+    <td class="success">Completed</td>
+    </tr>
+    <tr>
+    <td>#23524827484</td>
+    <td>23/09,2024</td>
+    <td>Benjamin</td>
+    <td>Asare</td>
+    <td>Bitcoin</td>
+    <td>0.24828</td>
+    <td>Part payment for a car</td>
+    <td class="warm">Completed</td>
+    </tr>
+    <tr>
+    <td>#23524827484</td>
+    <td>23/09,2024</td>
+    <td>Benjamin</td>
+    <td>Asare</td>
+    <td>Bitcoin</td>
+    <td>0.24828</td>
+    <td>Part payment for a car</td>
+    <td class="success">Completed</td>
+    </tr>
+    <tr>
+    <td>#23524827484</td>
+    <td>23/09,2024</td>
+    <td>Benjamin</td>
+    <td>Asare</td>
+    <td>Bitcoin</td>
+    <td>0.24828</td>
+    <td>Part payment for a car</td>
+    <td class="success">Completed</td>
+    </tr>
+    <tr>
+    <td>#23524827484</td>
+    <td>23/09,2024</td>
+    <td>Benjamin</td>
+    <td>Asare</td>
+    <td>Bitcoin</td>
+    <td>0.24828</td>
+    <td>Part payment for a car</td>
+    <td class="warm">Completed</td>
+    </tr>
+    <tr>
+    <td>#23524827484</td>
+    <td>23/09,2024</td>
+    <td>Benjamin</td>
+    <td>Asare</td>
+    <td>Bitcoin</td>
+    <td>0.24828</td>
+    <td>Part payment for a car</td>
+    <td class="success">Completed</td>
+    </tr>
+    <tr>
+    <td>#23524827484</td>
+    <td>23/09,2024</td>
+    <td>Benjamin</td>
+    <td>Asare</td>
+    <td>Bitcoin</td>
+    <td>0.24828</td>
+    <td>Part payment for a car</td>
+    <td class="danger">Completed</td>
+    </tr>
+    </tbody>
+</table>
+
+    
+</body>
+</html>
